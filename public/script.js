@@ -120,7 +120,7 @@ function createProductCard(produto) {
     btnDestacar.textContent = "Destacar";
 
     btnDetalhes.addEventListener("click", function() {
-        showProductDetails(produto);
+        window.location.href = "detalhes.html?id=" + produto.id;
     });
 
     btnDestacar.addEventListener("click", function() {
